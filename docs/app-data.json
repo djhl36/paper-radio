@@ -1,6 +1,436 @@
 {
- "generated": "2026-11-02 11:32",
+ "generated": "2026-12-14 17:14",
  "papers": [
+  {
+   "id": "doi-10-2196-104784",
+   "title": "Effect of an AI-Assisted Physiotherapy Program in Patients With Nonspecific Low Back Pain: Randomized Controlled Trial",
+   "year": "2026",
+   "pub_date": "2026-12-11",
+   "journal": "Journal of medical Internet research",
+   "authors": "Schmitter F, Mauch M, Nüesch C, Haufe F, Mündermann A, Netzer C.",
+   "affiliation": "Department of Spine Surgery, University Hospital of Basel, Basel, Switzerland",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/104784",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-117476",
+   "title": "AI Validation, Wearables, and the Next Frontier in Digital Therapeutics: Insights From the MedTech Conference 2026",
+   "year": "2026",
+   "pub_date": "2026-12-10",
+   "journal": "Journal of medical Internet research",
+   "authors": "Cuffari B.",
+   "affiliation": "",
+   "topics": [
+    "웨어러블",
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/117476",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-83193",
+   "title": "The Impact of Technology-Enhanced Learning on Knowledge and Skills in Health Care Education: Umbrella Review and Meta-Analysis",
+   "year": "2026",
+   "pub_date": "2026-12-10",
+   "journal": "Journal of medical Internet research",
+   "authors": "Kauser-Malik S, Chandrashekar G, Singh M, Kempegowda P.",
+   "affiliation": "Department of Applied Health Sciences, School of Health Sciences, College of Medicine and Health, University of Birmingham, Birmingham, B15 2TT, United Kingdom, 44 7721 930777",
+   "topics": [
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/83193",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-92098",
+   "title": "Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "year": "2026",
+   "pub_date": "2026-12-09",
+   "journal": "Journal of medical Internet research",
+   "authors": "Ye X, Liang R, Liu R.",
+   "affiliation": "School of Physical Education, China University of Geosciences (Wuhan), No. 388 Lumo Road, Hongshan District, Wuhan, Hubei, 430074, China, +1 807 145 2062",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.2196/92098",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2337-dc26-1634",
+   "title": "Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial",
+   "year": "2026",
+   "pub_date": "2026-12-09",
+   "journal": "Diabetes care",
+   "authors": "Szczerbinski L, Bebu I, Wangden TY, Konopka P, Citko-Rojewska A, Paszko A, Buse JB, Florez JC, Herman WH, Kahn SE, Krause-Steinrauf H, Li JH, Pop-Busui R, Smith K, Kretowski A, Udler MS, Mercader JM, Utzschneider KM, GRADE Research Group:\n.",
+   "affiliation": "Diabetes Section, Department of Medicine, Mass General Brigham, Boston, MA",
+   "topics": [
+    "당뇨",
+    "비만"
+   ],
+   "url": "https://doi.org/10.2337/dc26-1634",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1038-s41746-026-03575-5",
+   "title": "Patient interaction with AI based decision support systems in transplant care: Implications for relational design",
+   "year": "2026",
+   "pub_date": "2026-12-09",
+   "journal": "NPJ digital medicine",
+   "authors": "Sassi Z, Vu-Eickmann S, Roller R, Osmanodja B, Spencker JJ, Ömeroğlu ÖE, Burchardt A, Hahn M, Tretter M, Ott T, Dabrock P, Möller S, Budde K, Herrmann A.",
+   "affiliation": "Institute of Epidemiology and Preventive Medicine, Medical Sociology, University of Regensburg, Regensburg, Germany",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.1038/s41746-026-03575-5",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-108864",
+   "title": "Calibrated Probabilistic Prediction of Influenza Vaccination Uptake Using Behavioral and Demographic Features From Electronic Health Records: Machine Learning Approach",
+   "year": "2026",
+   "pub_date": "2026-12-09",
+   "journal": "Journal of medical Internet research",
+   "authors": "Kapner B, Mushkat T, Rappoport N.",
+   "affiliation": "Institute for Interdisciplinary Computational Science, Stein Faculty of Computer and Information Science, Ben-Gurion University of the Negev, 1 Ben Gurion Blvd, Beer-Sheva, Southern District, 8410501, Israel, 972 747795156",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/108864",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1249-mss-0000000000004225",
+   "title": "Molecules, Medals, and Medicine: Maximizing Human Potential Through Exercise and Technology. The Joseph B. Wolffe Memorial Lecture",
+   "year": "2026",
+   "pub_date": "2026-12-08",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Hawley JA.",
+   "affiliation": "Centre for Human Metabolism & Performance, The Mary MacKillop Institute for Health Research, Australian Catholic University, Victoria, AUSTRALIA",
+   "topics": [
+    "웨어러블",
+    "운동"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004225",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-91781",
+   "title": "Empowering Physical Activity Promotion Through AI-Generated Content: Scoping Review",
+   "year": "2026",
+   "pub_date": "2026-12-08",
+   "journal": "Journal of medical Internet research",
+   "authors": "Lu N, Lau PWC, Shi H, Ma J, Lander N, Song H, Chen S, Jiao J, Maddison R, Zhang Y.",
+   "affiliation": "Department of Sports and Health Sciences, Faculty of Arts and Social Sciences, Hong Kong Baptist University, Hong Kong SAR, China",
+   "topics": [
+    "당뇨",
+    "비만"
+   ],
+   "url": "https://doi.org/10.2196/91781",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-92739",
+   "title": "Young Adult Women's Preferences for and Access to Telehealth for Urinary Tract Infections: Community-Based Survey Study",
+   "year": "2026",
+   "pub_date": "2026-12-07",
+   "journal": "Journal of medical Internet research",
+   "authors": "Yarger J, Suskind AM, Hecht HK, Park IU, Wong I, Harper CC.",
+   "affiliation": "Philip R. Lee Institute for Health Policy Studies, University of California, San Francisco, Campus Box 0936, 490 Illinois Street, Floor 7, San Francisco, CA, 94158, United States, 1-415-476-4921, 1-415-476-0705",
+   "topics": [
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/92739",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-101112",
+   "title": "The Impact of Digital Health Interventions on Eating Behavior Traits in Adults With Overweight or Obesity: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "year": "2026",
+   "pub_date": "2026-12-07",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "He Y, Dong S, Liu Y, Cao X, Pan W, Tian W, Zhao Y, Feng X.",
+   "affiliation": "Department of Nursing, Faculty of Medicine, Zhejiang University, The Second Affiliated Hospital, Zhejiang University School of Medicine, No. 88 Jiefang Road, Shangcheng District, Hangzhou, Zhejiang, China, +86 18529519746",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.2196/101112",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2337-dc26-1635",
+   "title": "Stability and Transitions of Phenotypic Diabetes Clusters During Glucose-Lowering Therapy in the GRADE Clinical Trial",
+   "year": "2026",
+   "pub_date": "2026-12-07",
+   "journal": "Diabetes care",
+   "authors": "Szczerbinski L, Wangden TY, Bebu I, Citko-Rojewska A, Konopka P, Paszko A, Buse JB, Florez JC, Herman WH, Kahn SE, Krause-Steinrauf H, Li JH, Pop-Busui R, Smith K, Kretowski A, Mercader JM, Udler MS, Utzschneider KM, Glycemia Reduction Approaches in Diabetes: A Comparative Effectiveness Study (GRADE) Research Study Group\n.",
+   "affiliation": "Diabetes Section, Department of Medicine, Mass General Brigham, Boston, MA",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.2337/dc26-1635",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1002-oby-70308",
+   "title": "Wearable-Derived Physical Activity Patterns in Preclinical and Clinical Obesity",
+   "year": "2026",
+   "pub_date": "2026-11-14",
+   "journal": "Obesity (Silver Spring, Md.)",
+   "authors": "Zahid S, Yao Z, Grimes SN, Peng AW, Awol K, Blumenthal RS, Battle A, Martin SS, Blaha MJ.",
+   "affiliation": "Ciccarone Center for the Prevention of Cardiovascular Disease, Johns Hopkins University School of Medicine, Baltimore, Maryland, USA",
+   "topics": [
+    "웨어러블",
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.1002/oby.70308",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1002-oby-70309",
+   "title": "Two-Year Weight Loss With a Breath Biofeedback mHealth Program: A Real-World Evidence Study",
+   "year": "2026",
+   "pub_date": "2026-11-14",
+   "journal": "Obesity (Silver Spring, Md.)",
+   "authors": "Wu R, Carbó CR, Falkenhain K, Little JP.",
+   "affiliation": "Keyto, Inc. (dba Key to Health), San Francisco, California, USA",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.1002/oby.70309",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1016-j-landig-2026-101059",
+   "title": "Personalised mobile health coaching from early pregnancy to 12-months postpartum for females at risk of gestational diabetes (Bump2Baby and Me): a multicentre, randomised controlled trial",
+   "year": "2026",
+   "pub_date": "2026-11-12",
+   "journal": "The Lancet. Digital health",
+   "authors": "O'Reilly SL, McAuliffe F, Teede H, Burden C, Campoy C, Maindal HT, Harrison CL, Davies A, Bermúdez MG, Laws R, Versace V, Feyissa T, Lee GR, O'Shea P, Laursen DH, Vrangbæk K, Skinner T.",
+   "affiliation": "School of Agriculture and Food Science, University College Dublin, Dublin, Ireland; UCD Perinatal Research Centre, University College Dublin and National Maternity Hospital, Dublin, Ireland. Electronic address:",
+   "topics": [
+    "당뇨",
+    "비만",
+    "운동"
+   ],
+   "url": "https://doi.org/10.1016/j.landig.2026.101059",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-101973",
+   "title": "Forecasting Next-Day Alcohol Craving in Individuals With Problematic Alcohol Use With Multimodal Data and a Tiny Recurrent Neural Network: Prospective Longitudinal Study",
+   "year": "2026",
+   "pub_date": "2026-11-11",
+   "journal": "Journal of medical Internet research",
+   "authors": "Lee D, Lee JY, Lee H, Kwon M, Song S, Yoon J, Jung YC, Ahn WY, Choi JS.",
+   "affiliation": "AI Institute, Seoul National University, Seoul, Republic of Korea",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.2196/101973",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-89787",
+   "title": "Anticipated Effects of Using a Poststroke Patient Portal for Stroke Survivors and Carers: Semistructured Interview Study",
+   "year": "2026",
+   "pub_date": "2026-11-11",
+   "journal": "Journal of medical Internet research",
+   "authors": "Rowland-Coomber S, Huo Z, Mustafa M, Stevens E, McKevitt C, Neate T, Chapman M, O'Connell MD, Emmett ES, Bhalla A, Curcin V, Wolfe CDA, Marshall IJ, Wyatt D.",
+   "affiliation": "Department of Primary Care & Data Science, School of Life Course and Population Health Science, King's College London, Addison House, Guy's Campus, London, England, SE1 1UL, United Kingdom, 020 7188 7188",
+   "topics": [
+    "당뇨",
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/89787",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-95689",
+   "title": "Home-Based, Digitally Assisted Dyadic Tai Chi Intervention for Patients With Chronic Heart Failure and Their Caregivers: Development of an Intervention and Pilot Randomized Controlled Trial",
+   "year": "2026",
+   "pub_date": "2026-11-11",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Zhang Y, Ngai FW, Cao L, Lu X, Zhang W, Wei L, Xie YJ.",
+   "affiliation": "Department of Cardiology, Affiliated Hospital of Qingdao University, Qingdao, Shandong, China",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/95689",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-103317",
+   "title": "Smartwatch-Measured Clinician Perceptions of Emergency Department Crowding and Their Association With Objective Metrics: Prospective Observational Study",
+   "year": "2026",
+   "pub_date": "2026-11-10",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Yoon JS, Park S, Muir KJ, DeGuzman PB, Shin SY, Chang H, Kim T, Lee SU, Hong S, Cha WC, Yoo J.",
+   "affiliation": "Department of Digital Health, SAIHST, Sungkyunkwan University, Seoul, Republic of Korea",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.2196/103317",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-101195",
+   "title": "Behavioral Interactions Shaping the Use of a Mobile Health Intervention for Diabetic Foot Self-Care Among People With Diabetes and Caregivers: COM-B and TDF Qualitative Analysis",
+   "year": "2026",
+   "pub_date": "2026-11-10",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Rebull SM, Almeida-Huanca G, Jauregui Mantilla J, Cruzado-Castro L, García Cruz S, Perel P, Miranda JJ, Siddique J, Seiglie J, Liu H, Jan S, Downey L, Beran D, Armstrong DG, Comina G, Lazo-Porras M, Zafra-Tanaka JH.",
+   "affiliation": "CRONICAS Center of Excellence in Chronic Diseases, Universidad Peruana Cayetano Heredia, Av. Armendariz 445, Miraflores, Lima, Lima Province, 15074, Peru, 51 1 241 6978",
+   "topics": [
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/101195",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-101138",
+   "title": "Visualizing Health in Platform Work by Comparing Freelancers, Couriers, and Taxi Drivers in Sweden: Participatory Photovoice Study",
+   "year": "2026",
+   "pub_date": "2026-11-10",
+   "journal": "Journal of medical Internet research",
+   "authors": "Lundh F, Kvart S, Baron SL, Bodin T, Franco M, Håkansta C, Kreshpaj B, Muntaner C, Ustek-Spilda F, Matilla-Santander N.",
+   "affiliation": "Unit of Occupational Medicine, Institute of Environmental Medicine, Karolinska Institutet, Solnavägen 4, Stockholm, Stockholm, 113 65, Sweden, 46 727131416",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/101138",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-94570",
+   "title": "Compliance-by-Design in an AI-Enabled Platform for Early Crohn Disease Interception: A Viewpoint",
+   "year": "2026",
+   "pub_date": "2026-11-09",
+   "journal": "Journal of medical Internet research",
+   "authors": "Scaldaferri F, Puca P, Fiorelli E, Bosmans J, Vesely R, D'Haens G, Colombel JF, Torres J, Gasbarrini A, Cesario A.",
+   "affiliation": "Centro per le Malattie Apparato Digerente (CEMAD), IBD Unit, UOC Medicina Interna e Gastroenterologia, Agostino Gemelli University Polyclinic, Rome, Lazio, Italy",
+   "topics": [
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/94570",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-1038-s41746-026-03414-7",
+   "title": "Effective trialing of digital interventions in daily life - the mental health perspective",
+   "year": "2026",
+   "pub_date": "2026-11-06",
+   "journal": "NPJ digital medicine",
+   "authors": "Ebner-Priemer UW, Deserno L, Reichert M.",
+   "affiliation": "Mental mHealth Lab, Department of Sports and Sports Science, Karlsruhe Institute of Technology, Karlsruhe, Germany",
+   "topics": [
+    "JITAI",
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.1038/s41746-026-03414-7",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-96782",
+   "title": "Association Between Intradialytic Foot Temperature Gradients and Severe Peripheral Artery Disease in Patients Undergoing Hemodialysis: Prospective Cohort Study",
+   "year": "2026",
+   "pub_date": "2026-11-06",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Lin DS, Wu CC, Yang CW, Lee JK, Hsu CY.",
+   "affiliation": "Department of Internal Medicine, Division of Cardiology, Shin Kong WHS Memorial Hospital, Taipei, Taiwan",
+   "topics": [
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/96782",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-98870",
+   "title": "Effectiveness of a Multicomponent Digital Therapeutic Program on Inhaled Medication Adherence in Chronic Obstructive Pulmonary Disease: Pilot Randomized Controlled Trial",
+   "year": "2026",
+   "pub_date": "2026-11-06",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Wu H, Dong F, Cui Y, Hu D, Zhang Y, Peng T, Peng Y, Li X, Li Y, Li X, Chen Y, Yu Q, Niu H, Yang T.",
+   "affiliation": "Peking University China-Japan Friendship School of Clinical Medicine, Yinghua Street, Beijing, 100029, China, 86 8420-5566",
+   "topics": [
+    "당뇨"
+   ],
+   "url": "https://doi.org/10.2196/98870",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-64502",
+   "title": "Patient Engagement in a Virtual Cardiac Rehabilitation Platform: Secondary Analysis of the ERA-Nudge Trial",
+   "year": "2026",
+   "pub_date": "2026-11-06",
+   "journal": "JMIR mHealth and uHealth",
+   "authors": "Gupta P, Durfee J, Waughtal J, Fletcher DR, Polsinelli VB, Vathsangam H, Hilton JF, Beatty AL, Ho PM, Allen LA, Bull SS, Peterson PN.",
+   "affiliation": "Division of Cardiology, Department of Medicine, University of California, San Francisco, 555 Mission Bay Boulevard S, San Francisco, CA, 94158, United States",
+   "topics": [
+    "비만",
+    "운동"
+   ],
+   "url": "https://doi.org/10.2196/64502",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-98495",
+   "title": "Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review",
+   "year": "2026",
+   "pub_date": "2026-11-05",
+   "journal": "Journal of medical Internet research",
+   "authors": "Chen M, Ma A, Wang C, Lyu C, He Y, Xu Z, Li X, Cheng D, Li J, Wang L.",
+   "affiliation": "School of Nursing, Henan Medical University, 601 Jinsui Avenue, Hongqi District, Xinxiang, China",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.2196/98495",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-92971",
+   "title": "Evidence-Based Alignment of Reddit Peer Advice for Depression and Anxiety: Qualitative Content Analysis",
+   "year": "2026",
+   "pub_date": "2026-11-04",
+   "journal": "Journal of medical Internet research",
+   "authors": "Takizawa Y, Abedin E, Glover J, Bastani P.",
+   "affiliation": "College of Human Sciences and Culture, Flinders University, Adelaide, South Australia, Australia",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.2196/92971",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-99718",
+   "title": "Cognitive Behavioral Therapy-Based Digital Interventions for Illicit Substance Use Disorders: Scoping Review of Intervention Design, Efficacy Indicators, and Methodological Gaps",
+   "year": "2026",
+   "pub_date": "2026-11-03",
+   "journal": "Journal of medical Internet research",
+   "authors": "Kim S, Jung SJ, Kang M, Chon Y, Lee NR, Gyu Il H, Choi IY, Kim DJ, Chun JW.",
+   "affiliation": "Department of Medical Sciences, College of Medicine, The Catholic University of Korea, Seoul, Republic of Korea",
+   "topics": [
+    "JITAI"
+   ],
+   "url": "https://doi.org/10.2196/99718",
+   "has_audio": false
+  },
+  {
+   "id": "doi-10-2196-95241",
+   "title": "The Digital Twin Paradigm in Head and Neck Cancer: Clinical Opportunities and Challenges",
+   "year": "2026",
+   "pub_date": "2026-11-03",
+   "journal": "Journal of medical Internet research",
+   "authors": "Yu H, Jiang L, Tan Z, Wu J, Ge M.",
+   "affiliation": "The Second Clinical Medical College, Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.2196/95241",
+   "has_audio": false
+  },
   {
    "id": "doi-10-2337-dc26-1042",
    "title": "Continuous Glucose Monitoring Metrics and Risks of Severe Hypoglycemia and Diabetic Ketoacidosis in Type 1 Diabetes: A Pooled Analysis",
@@ -1164,6 +1594,22 @@
    "summary_md": "## 배경\n글루카곤 유사 펩타이드-1 수용체 작용제, 이른바 지엘피원 계열 비만·당뇨 치료제는 임상적으로 의미 있는 체중 감량을 일으킵니다. 그러나 실제 진료 현장에서는 세 가지 벽에 부딪힙니다. 첫째 낮은 복약 지속률, 둘째 치료를 중단하게 만드는 위장관 부작용, 셋째 약을 끊은 뒤의 빠른 체중 재증가입니다.\n\n## 방법\n미국 터프츠대학교 프리드먼 영양과학정책대학원의 쿡 연구자가 2026년 Journal of Medical Internet Research에 발표한 관점 논문입니다. 사회인지이론과 행동경제학의 이론적 결정 요인을 위 세 가지 문제 영역에 각각 대응시키고, 이를 구체적인 디지털 개입 유형과 연결했습니다. 근거는 확립됨, 관찰연구 수준, 가설 수준의 3단계로 등급화했습니다.\n\n## 결과\n핵심 가설은 약물이 만들어내는 '습관의 창'입니다. 식욕 충동이 약해지면 음식에 쓰이던 자기통제 부담과 인지 자원이 줄고, 그 기간 동안 습관 형성이 평소보다 쉬워진다는 것입니다. 자기효능감과 성공 경험, 현재 편향, 기본값 설정, 손실 회피 같은 기제가 각각 복약 알림, 부작용 대처 코칭, 중단 후 유지 프로그램에 매핑됩니다. 다만 인용된 관찰 데이터는 가설 생성 수준이며 선택 편향에 노출되어 있습니다.\n\n## 시사점\n디지털 행동 프로그램은 선택적 부가물이 아니라 약물치료의 구조적 보완재로 봐야 한다는 주장입니다. 저자는 약물 중단 후 추적관찰을 포함한 무작위 대조시험과 기전 매개 분석을 우선 연구 과제로 제시했습니다."
   },
   {
+   "id": "doi-10-1249-mss-0000000000004117",
+   "title": "Association of Reallocation of Movement Behaviors with Ectopic Fat Accumulation: A Cross-Sectional Analysis of the UK Biobank Cohort",
+   "year": "2027",
+   "pub_date": "2026-09-07",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Li J, Thackray AE, King JA, Petherick ES, Jin Z, Miyashita M, Johnson W, Stensel DJ.",
+   "affiliation": "National Centre for Sport and Exercise Medicine, School of Sport, Exercise and Health Sciences, Loughborough University, Loughborough, UNITED KINGDOM",
+   "topics": [
+    "당뇨",
+    "비만",
+    "운동"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004117",
+   "has_audio": false
+  },
+  {
    "id": "doi-10-2196-94675",
    "title": "Prevalence of Use of Mobile Food Delivery Services During School Hours in the United States: Survey Study",
    "year": "2026",
@@ -1371,6 +1817,20 @@
    "summary_md": "## 배경\n자동 심전도 판독 도구는 지난 10년간 크게 발전했지만, 기존 기계학습은 특정 과제용 라벨에 지나치게 의존해 심전도가 가진 진단·예측 잠재력을 충분히 끌어내지 못했다. 연구진은 범용성과 임상 적용성을 높인 대규모 심전도 파운데이션 모델 ECG-CLIP을 개발했다.\n\n## 방법\n스크립스 헬스 GE MUSE 시스템의 2008년 1월 15일부터 2019년 1월 15일까지 환자 54만 2288명, 170만 건 이상의 심전도와 임상의 판독문 쌍을 사용했다. 마스킹 기반 심전도 복원과 심전도·텍스트 대조학습의 2단계 사전학습을 거쳤고, 80만 건 이상의 심전도를 가진 독립 외부 데이터셋 MIMIC-IV로 5겹 교차검증(AUC)했다. 지도학습 기준 모델 2종, 비심전도 파운데이션 모델 1종, 심전도 신호 전용 파운데이션 모델 3종(ECGFounder, DeepECG-SL, DeepECG-SSL)과 비교했다.\n\n## 결과\n급성 심근경색·심장 아밀로이드증·비후성 심근병증 검출, 정상 동율동에서의 심방세동 예측, 30일 응급실 및 수술 후 사망과 3년 내 만성콩팥병·2형 당뇨병 발생 예측 전반에서 기준 모델을 상회했다. 질환 검출에서는 최고 성능 비교 모델과 동일한 AUC에 평균 90.8% 적은 학습 데이터로 도달했다. 양성 라벨이 10개뿐인 극저라벨 상황에서도 급성 심근경색 검출 AUC 0.910(0.903–0.916) 대 0.884(0.876–0.892), 심장 아밀로이드증 0.790 대 0.777, 비후성 심근병증 0.772 대 0.754, 심방세동 예측 0.777 대 0.765로 2위 모델을 유의하게 앞섰다. 단일 유도만 쓸 때도 전벽·하벽 급성 심근경색 검출에서 좋은 성능을 보였고, 정보가 적다고 여겨지던 유도에서도 지도학습 기준 모델을 능가했다.\n\n## 시사점\n심전도와 판독문을 함께 학습하면 임상적으로 의미 있는 표현을 얻어, 라벨이 부족한 환경에서도 정확하고 데이터 효율적이며 해석 가능한 위험 예측이 가능하다. 희귀질환처럼 사례 수집이 어려운 영역, 그리고 자원이 제한된 현장이나 단일 유도 웨어러블 기기로의 확장 배포에 실질적 근거를 제공한다."
   },
   {
+   "id": "doi-10-1249-mss-0000000000004131",
+   "title": "Effects of Soft/Quiet Running Cues Versus Changing to a Forefoot Strike Pattern on Gait Mechanics",
+   "year": "2027",
+   "pub_date": "2026-09-01",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Sarantos L, Zeppetelli DJ, Dempsey CA, Sara LK, Johnson CD.",
+   "affiliation": "U.S. Army Research Institute of Environmental Medicine, Natick, MA",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004131",
+   "has_audio": false
+  },
+  {
    "id": "doi-10-2196-109682",
    "title": "From Measurement to Meaning: The Next Decade of the Quantified Self",
    "year": "2026",
@@ -1472,6 +1932,20 @@
    "title_ko": "건강 연구에서의 디지털 표현형: 방법론, 공백, 기회에 대한 스코핑 리뷰",
    "one_liner": "웨어러블 건강 연구 162편 중 표본수 근거 제시는 30%뿐",
    "summary_md": "## 배경\n스마트워치와 활동량계 같은 연결형 기기는 행동, 생리, 환경 데이터를 끊임없이 만들어냅니다. 이를 활용해 개인의 건강 상태를 파악하는 디지털 표현형이 유망한 패러다임으로 떠올랐지만, 이 데이터를 어떻게 분석해야 하는지에 대한 합의는 부족합니다. 분석 관행이 제각각이고 방법론 보고가 부실하면 재현성과 비교 가능성, 결과의 타당성이 흔들립니다.\n\n## 방법\n펍메드, 스코퍼스, 엠베이스, 웹오브사이언스를 검색하고 구글 스콜라를 보조로 활용해 2024년 12월 31일까지 발표된 논문을 수집했습니다. 사람을 대상으로 웨어러블 기기를 사용한 종단 연구가 대상이며, 여러 연구자가 독립적으로 선별했습니다. 표본 크기 결정, 변수 선택과 정의, 데이터 정제와 전처리, 디지털 표현형 방법, 예측 모델링, 대규모 데이터에서의 통계적 유의성 처리라는 6개 방법론 영역을 추출했습니다.\n\n## 결과\n총 162편이 포함됐고 89퍼센트인 144편이 2018년 이후, 57퍼센트인 92편이 북미 연구였습니다. 기기는 활동량계 81편 50퍼센트, 스마트폰 35편 22퍼센트, 가속도계 26편 16퍼센트, 스마트워치 24편 15퍼센트 순이었습니다. 주요 결과 변수는 활동량 67편 41퍼센트, 수면 65편 40퍼센트, 걸음 수 63편 39퍼센트, 심박수 46편 28퍼센트였습니다. 전처리는 88편 54퍼센트로 가장 많이 보고됐지만 결측치 처리는 35편 22퍼센트에 그쳤습니다. 표본 크기 결정 방법은 48편 30퍼센트, 변수 선택 방법은 43편 27퍼센트, 디지털 표현형 기법은 48편 30퍼센트로 주로 회귀 기반이었고, 예측 모델링은 28편 17퍼센트에 불과하며 검증 절차 보고가 빈약했습니다. 고차원 데이터의 통계적 문제를 명시적으로 논의한 연구는 7편 4.3퍼센트뿐이었습니다.\n\n## 시사점\n디지털 표현형 연구는 빠르게 성장하지만 방법론은 여전히 이질적이고 표준화되지 않았습니다. 명확한 분석 프레임워크와 일관된 보고 관행이 필요하며, 특히 표본 크기 산정, 전처리, 변수 정의, 예측 모델 검증, 통계적 추론의 투명성 확보가 시급합니다."
+  },
+  {
+   "id": "doi-10-1249-mss-0000000000004118",
+   "title": "Knee Cartilage Composition, Morphology, and Function in Asymptomatic Recreational Runners, Non-Runners, and Obese Adults: A Matched 4HAIE Magnetic Resonance Imaging Study",
+   "year": "2027",
+   "pub_date": "2026-08-27",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Slovak L, Plesek J, Sustková L, Zahradnik D, Uchytil J, Sustek J, Skypala J, Urbaczka J, Golian M, Nieminen MT, Casula V, Jandacka D.",
+   "affiliation": "Department of Human Movement Studies, Human Motion Diagnostic Center, University of Ostrava, Ostrava, CZECH REPUBLIC",
+   "topics": [
+    "비만"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004118",
+   "has_audio": false
   },
   {
    "id": "doi-10-2196-109935",
@@ -1627,6 +2101,20 @@
    "summary_md": "## 배경\n고령자 인지저하는 세계적 부담이며, 신체 비활동은 치매의 대표적인 교정 가능 위험요인이다. 가상현실(VR) 운동, 엑서게임, 원격 운동 등 디지털 운동 중재가 확산되고 있지만, 어떤 방식이 어떤 인지 영역에 가장 효과적인지는 불분명했다.\n\n## 방법\n60세 이상 고령자 대상 무작위대조시험 51편(3,673명)을 포함해 베이지안 네트워크 메타분석을 수행했다. 비교한 4가지 중재: 몰입형 VR 운동(IVR_E), 비몰입형 엑서게임(NI_ExG), 원격 운동(RE), VR 운동+인지훈련 결합(VR_EC). 결과는 전반적 인지, 집행기능, 기억력의 3개 영역으로 나눠 SUCRA로 순위를 매겼다.\n\n## 결과\n- **전반적 인지**(30편): 엑서게임이 비중재 대비 SMD 0.51, 일반 중재 대비 0.32로 유의한 개선. 몰입형 VR 운동은 SUCRA 순위 1위(SMD 0.74).\n- **집행기능**(33편): 엑서게임만 유의(SMD 0.39).\n- **기억력**(20편): 원격 운동이 유일하게 통계적으로 견고한 개선(비중재 대비 SMD 1.30, 일반 중재 대비 1.22). 누적 운동 1,000분 이상에서 기억력 이득이 안정적.\n- 대부분 비교의 근거 확실성은 매우 낮음.\n\n## 시사점\n효과는 인지 영역별로 다르다(domain-specific). 확장성이 좋은 원격 운동과 엑서게임은 농촌·자원 부족 환경의 고령자에게 실용적 선택지이며, 디지털 헬스 투자와 임상 가이드라인의 근거 기반이 될 수 있다."
   },
   {
+   "id": "doi-10-1249-mss-0000000000004111",
+   "title": "Accuracy in Step Counting Is Not Accuracy in Quantifying Walking Activity: A Criterion Validity Study of Wearable Devices Under Free-Living Conditions",
+   "year": "2026",
+   "pub_date": "2026-08-18",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Chanteau A, Faity G, Mahe G, LE Faucheur A.",
+   "affiliation": "Univ Rennes, M2S (Laboratoire Mouvement, Sport, Santé), Rennes, FRANCE",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004111",
+   "has_audio": false
+  },
+  {
    "id": "doi-10-2337-dc26-0886",
    "title": "Glucose in Motion: Characterizing Temporal Patterns in Real-World Glycemic Control in a Large Observational Cohort",
    "year": "2026",
@@ -1676,6 +2164,20 @@
    "title_ko": "근로자의 심리적 디스트레스 감소를 위한 신체활동 촉진 모바일 헬스 중재: 무작위 대조 시험",
    "one_liner": "스마트폰 앱이 근로자 스트레스를 3개월간 소폭 낮췄으나 효과는 지속되지 않음",
    "summary_md": "## 배경\n모바일 헬스 중재는 정신건강 문제 해결의 잠재적 대안으로 주목받고 있지만, 신체활동을 표적으로 한 앱이 일반적으로 건강한 근로자의 심리적 디스트레스를 실제로 낮출 수 있는지에 대한 근거는 아직 부족하다.\n\n## 방법\n일본에서 진행된 공개 라벨 2군 병렬 무작위 대조 시험으로, 총 793명의 근로자를 중재군 397명과 대조군 396명에 1대 1로 배정했다. 중재군은 신체활동과 정신건강을 수동적으로 모니터링하는 단독형 스마트폰 앱을 3개월간 사용했고, 대조군은 직무 스트레스 관련 소책자를 받았다. 주요 결과지표는 케슬러 심리적 디스트레스 척도 6문항 버전이며, 기저·3개월·6개월 시점에 평가하고 반복측정 선형혼합모형으로 분석했다.\n\n## 결과\n3개월 시점에 중재군의 심리적 디스트레스가 유의하게 감소했다. 평균 차이는 마이너스 0.56점, 95퍼센트 신뢰구간 마이너스 1.11에서 마이너스 0.02, P값 0.04, 코헨 d 마이너스 0.17이었다. 다만 이 효과는 6개월 시점에는 유지되지 않았다. 자가보고 신체활동은 두 군 모두 감소했고 군간 차이는 없었다. 중재군의 디지털 기록 활동량은 7.92분 증가했으나, 대조군과 비교할 수 없는 자료였다. 기저 디스트레스가 없거나 경미했던 참가자에서 효과가 더 컸다. 평균 차이 마이너스 0.63점, 코헨 d 마이너스 0.19.\n\n## 시사점\n효과크기가 작고 단기에 그쳐 임상적·실무적 의의는 제한적이다. 직장 정신건강 예방 도구로서 가능성은 있으나, 효과를 지속시키려면 부스터 참여 전략이 필요하다."
+  },
+  {
+   "id": "doi-10-1249-mss-0000000000004107",
+   "title": "Executive Dysfunction in Children with ADHD and Sleep Problems: Does Physical Activity Matter?",
+   "year": "2026",
+   "pub_date": "2026-08-14",
+   "journal": "Medicine and science in sports and exercise",
+   "authors": "Liang X, Xu RH, Chen M, Su LI, Tse ACY, Hsu CL, Sun F, Li X, Kuo CH, Shum DHK, Li SX.",
+   "affiliation": "Department of Health and Physical Education, The Education University of Hong Kong, Hong Kong SAR, CHINA",
+   "topics": [
+    "웨어러블"
+   ],
+   "url": "https://doi.org/10.1249/mss.0000000000004107",
+   "has_audio": false
   },
   {
    "id": "doi-10-2196-98144",
